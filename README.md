@@ -31,6 +31,9 @@ Therefore:
 x = 2.2
 y = 1.4
 z = 1.2
+
+
+
 Requirements
 - Python 3.8 or later
 - No external Python libraries are required
@@ -54,6 +57,8 @@ Reduced row-echelon form (RREF):
 [     0.0000      1.0000      0.0000 |     1.4000 ]
 [     0.0000      0.0000      1.0000 |     1.2000 ]
 
+
+
 Result:
 Unique solution exists.
 x1 = 2.2000
@@ -67,8 +72,12 @@ Infinite solutions	One or more variables are free
 No solution	The equations are inconsistent
 
 
+
+
 How to use your own equations
 Edit the augmented_matrix variable inside main() in gauss_jordan.py.
+
+
 
 For example, for:
 x + y = 5
@@ -78,6 +87,8 @@ augmented_matrix = [
     [1, 1, 5],
     [2, 1, 8]
 ]
+
+
 Each row contains the coefficients of the variables, followed by the equation's constant. Keep the variable order consistent across all rows.
 Concepts covered
 - Linear Algebra
